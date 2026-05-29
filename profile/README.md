@@ -24,7 +24,7 @@ brew install pith-labs/tap/pith
 ## Example
 
 ```bash
-pith q "Refactor retry worker with idempotency and DLQ safety" --json
+pith q "Refactor retry worker with idempotency and DLQ safety" --plain
 ```
 
 ## Contributing
